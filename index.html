@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Portfolio, CV and contact">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <nav class="sidebar" aria-label="Social links">
+    <ul id="socials"></ul>
+  </nav>
+
+  <main class="layout">
+    <aside class="profile">
+      <img id="headshot" class="headshot" alt="">
+      <h1 id="name"></h1>
+      <p id="tagline" class="tagline"></p>
+      <div id="bio" class="bio"></div>
+      <a id="email" class="email"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span></span></a>
+      <a id="cv" class="button" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i><span></span></a>
+    </aside>
+
+    <section class="work" aria-labelledby="gallery-title">
+      <h2 id="gallery-title"></h2>
+      <ul id="gallery" class="gallery"></ul>
+    </section>
+  </main>
+
+  <footer class="footer"><span id="footer"></span></footer>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Image viewer">
+    <button class="lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lb-nav lb-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+    <figure>
+      <img id="lb-img" alt="">
+      <figcaption>
+        <h3 id="lb-title"></h3>
+        <p id="lb-desc"></p>
+        <a id="lb-link" target="_blank" rel="noopener">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </figcaption>
+    </figure>
+    <button class="lb-nav lb-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+  </dialog>
+
+  <script src="main.js"></script>
+</body>
+</html>
