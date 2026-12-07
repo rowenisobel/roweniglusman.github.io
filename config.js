@@ -6,14 +6,14 @@
 window.SITE = {
 
   /* ---------- About you ---------- */
-  name: "Your Name",
-  tagline: "Writer · Designer · Researcher",
+  name: "Rowen Glusman",
+  tagline: "Ph.D. Candidate, MPIA",
   headshot: "images/headshot.svg",          // replace with e.g. "images/headshot.jpg"
   bio: [
     "Write a short bio here — two or three sentences about who you are and what you make.",
     "You can add a second paragraph too, or delete this one."
   ],
-  email: "you@example.com",
+  email: "roglusman@mpia.de",
   cv: "assets/cv.pdf",                        // replace this PDF with your own CV (keep the name, or change it here)
   cvLabel: "Download CV",
 
@@ -46,13 +46,11 @@ window.SITE = {
      Remove any you don't use; add more by copying a line.
      Icon names come from https://fontawesome.com/search?ic=brands (free icons). */
   socials: [
-    { label: "LinkedIn",  url: "https://www.linkedin.com/in/yourname",   icon: "fa-brands fa-linkedin-in" },
-    { label: "Goodreads", url: "https://www.goodreads.com/yourname",     icon: "fa-brands fa-goodreads-g" },
-    { label: "Instagram", url: "https://www.instagram.com/yourname",     icon: "fa-brands fa-instagram" },
-    { label: "Bluesky",   url: "https://bsky.app/profile/yourname",      icon: "fa-brands fa-bluesky" },
-    { label: "X",         url: "https://x.com/yourname",                 icon: "fa-brands fa-x-twitter" },
-    { label: "GitHub",    url: "https://github.com/yourname",            icon: "fa-brands fa-github" },
-    { label: "Email",     url: "mailto:you@example.com",                 icon: "fa-solid fa-envelope" }
+    { label: "LinkedIn",  url: "https://www.linkedin.com/in/rowenisobel",   icon: "fa-brands fa-linkedin-in" },
+    { label: "Goodreads", url: "https://www.goodreads.com/QEX",     icon: "fa-brands fa-goodreads-g" },
+    { label: "Instagram", url: "https://www.instagram.com/pennyroyalchai",     icon: "fa-brands fa-instagram" },
+    { label: "GitHub",    url: "https://github.com/rowenisobel",            icon: "fa-brands fa-github" },
+    { label: "Email",     url: "mailto:roglusman@mpia.de",                 icon: "fa-solid fa-envelope" }
   ],
 
   /* ---------- Gallery of latest work ----------
